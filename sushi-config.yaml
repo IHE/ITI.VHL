@@ -8,8 +8,8 @@ name: IHE_ITI_VHL
 title: "Verifiable Health Links"
 description: Patient Mediated sharing of their health information using internet accessible verifiable health link.
 #releaseLabel: ci-build
-releaseLabel: ballot
-#releaseLabel: trial-use
+#releaseLabel: ballot
+releaseLabel: trial-use
 #releaseLabel: release
 status: draft
 publisher:
