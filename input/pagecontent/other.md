@@ -10,7 +10,10 @@ This section modifies other IHE profiles or the General Introduction appendices 
 
 | Actor                         | Definition                                                                                |
 | ----------------------------- | ------------------------------------------------------------------------------------------|
-| none |  |
+| Trust Anchor | A system that maintains and publishes the trust list for a VHL trust network. It accepts PKI material submitted by VHL Sharers and VHL Receivers as Decentralized Identifiers (DIDs) Documents and makes it available to participants, so that they can verify VHL signatures and authenticate one another. |
+| VHL Holder | An entity that requests a Verifiable Health Link (VHL) from a VHL Sharer, holds it, and presents it to a VHL Receiver of the patient's choosing. |
+| VHL Receiver | A system that scans a Verifiable Health Link (VHL) from a VHL Holder, verifies it against the trust list, and uses it to retrieve a document manifest from a VHL Sharer. |
+| VHL Sharer | A system that generates a Verifiable Health Link (VHL) at the request of a VHL Holder, and that returns the manifest of the documents a VHL designates when a VHL Receiver presents it. |
 {:.grid .table-striped}
 
 
@@ -24,7 +27,11 @@ This section modifies other IHE profiles or the General Introduction appendices 
 
 | Transaction                    | Definition                                                                              |
 | ------------------------------ | --------------------------------------------------------------------------------------- |
-| none |  |
+| Submit PKI Material with DID [ITI-131] | Submit PKI material to a Trust Anchor as a Decentralized Identifiers (DIDs) Document. |
+| Retrieve Trust List with DID [ITI-132] | Retrieve the trust list from a Trust Anchor, obtaining the Decentralized Identifiers (DIDs) Documents that carry the PKI material of the other participants in the trust network. |
+| Generate VHL [ITI-133] | Request generation of a Verifiable Health Link (VHL) over a set of health document/documents, returned as a QR code or, where the VC Enveloped VHL Option is supported, as a signed Verifiable Credential. |
+| Provide VHL [ITI-134] | A VHL Holder presents a VHL to a VHL Receiver, by displaying or printing the QR code for scanning or, where the VC Enveloped VHL Option is supported, by conveying it as a signed Verifiable Credential. |
+| Retrieve Manifest [ITI-135] | A VHL Receiver retrieves a document manifest from a VHL Sharer using a previously verified VHL as authorization. |
 {:.grid .table-striped}
 
 ## IHE Technical Frameworks General Introduction Appendix D: Glossary

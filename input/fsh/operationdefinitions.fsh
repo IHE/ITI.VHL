@@ -49,7 +49,7 @@ Usage: #definition
   * max = "1"
   * searchType = #string
   * type = #string
-  * documentation = "Optional. User-supplied passcode for passcode-protected VHLs. If provided, the VHL Sharer SHALL securely hash and store this passcode for validation during manifest retrieval ([ITI-YY5](ITI-YY5.html)). The 'P' flag SHALL be included in the flag parameter when a passcode is set."
+  * documentation = "Optional. User-supplied passcode for passcode-protected VHLs. If provided, the VHL Sharer SHALL securely hash and store this passcode for validation during manifest retrieval ([ITI-135](ITI-135.html)). The 'P' flag SHALL be included in the flag parameter when a passcode is set."
 * parameter[+]
   * name = #purposeOfUse
   * use = #in
@@ -57,7 +57,7 @@ Usage: #definition
   * max = "*"
   * type = #string
   * searchType = #token
-  * documentation = "Optional. Purpose(s) of use the VHL Holder is authorizing for this share (e.g., TREAT, HPAYMT, HRESCH). The VHL Sharer SHALL persist these value(s) against the generated folder ID. When the VHL Sharer is grouped with an IHE PCF Consent Recorder or Consent Registry, these values SHALL populate Consent.provision.purpose on any Consent created for or bound to this folder. At [ITI-YY5](ITI-YY5.html) the VHL Sharer MAY use the recorded purpose to enforce consistency with the VHL Receiver's declared purpose claim (e.g., the OAuth access token's purposeOfUse claim, the SSRAA hl7-b2b extension, or credentialSubject.purposeOfUse in the self-issued Verifiable Credential)."
+  * documentation = "Optional. Purpose(s) of use the VHL Holder is authorizing for this share (e.g., TREAT, HPAYMT, HRESCH). The VHL Sharer SHALL persist these value(s) against the generated folder ID. When the VHL Sharer is grouped with an IHE PCF Consent Recorder or Consent Registry, these values SHALL populate Consent.provision.purpose on any Consent created for or bound to this folder. At [ITI-135](ITI-135.html) the VHL Sharer MAY use the recorded purpose to enforce consistency with the VHL Receiver's declared purpose claim (e.g., the OAuth access token's purposeOfUse claim, the SSRAA hl7-b2b extension, or credentialSubject.purposeOfUse in the self-issued Verifiable Credential)."
 * parameter[+]
   * name = #format
   * use = #in
@@ -78,6 +78,6 @@ Usage: #definition
   * min = 0
   * max = "1"
   * type = #Binary
-  * documentation = "A Binary resource (contentType application/vc) containing a W3C Verifiable Credential that carries the VHL. Populated only when format='vc' and the VHL Sharer supports the VC Enveloped VHL.\n\nThe VC is a JSON-LD document per the W3C Verifiable Credentials Data Model v2 with an embedded proof of type DataIntegrityProof per W3C Verifiable Credential Data Integrity 1.0. The VC is issued and signed by the VHL Sharer using its trust-network key (same DSC/key material used for HCERT/CWT signing), so the VHL Receiver validates the VC proof against the trust list via the existing trust framework (no new trust mechanism introduced).\n\nThe credentialSubject.id carries the VHL as the vhlink: URI. The two carriers convey the same payload fields in different encodings: this one as a base64url-encoded vhlink: URI, the HCERT carrier as a CBOR map at claim key 5. Exactly one of qrcode or verifiableCredential SHALL be populated.\n\nFor details see [ITI-YY3 VC Enveloped VHL Carrier (Option — format=vc)](ITI-YY3.html#vc-enveloped-vhl-carrier-option--formatvc)."
+  * documentation = "A Binary resource (contentType application/vc) containing a W3C Verifiable Credential that carries the VHL. Populated only when format='vc' and the VHL Sharer supports the VC Enveloped VHL.\n\nThe VC is a JSON-LD document per the W3C Verifiable Credentials Data Model v2 with an embedded proof of type DataIntegrityProof per W3C Verifiable Credential Data Integrity 1.0. The VC is issued and signed by the VHL Sharer using its trust-network key (same DSC/key material used for HCERT/CWT signing), so the VHL Receiver validates the VC proof against the trust list via the existing trust framework (no new trust mechanism introduced).\n\nThe credentialSubject.id carries the VHL as the vhlink: URI. The two carriers convey the same payload fields in different encodings: this one as a base64url-encoded vhlink: URI, the HCERT carrier as a CBOR map at claim key 5. Exactly one of qrcode or verifiableCredential SHALL be populated.\n\nFor details see [ITI-133 VC Enveloped VHL Carrier (Option — format=vc)](ITI-133.html#vc-enveloped-vhl-carrier-option--formatvc)."
 
 

@@ -19,7 +19,7 @@ url of H is [[ActorDefinition-VHLHolder.html]]
 url of VHLR is [[ActorDefinition-VHLReceiver.html]]
 url of VHLS is [[ActorDefinition-VHLSharer.html]]
 
-VHLS -- H : "  Generate VHL [ITI-YY3]"
-H -- VHLR : "  Provide VHL [ITI-YY4]"
-VHLS -- VHLR : "  Retrieve Manifest [ITI-YY5]"
+VHLS -- H : "  Generate VHL [ITI-133]"
+H -- VHLR : "  Provide VHL [ITI-134]"
+VHLS -- VHLR : "  Retrieve Manifest [ITI-135]"
 @enduml

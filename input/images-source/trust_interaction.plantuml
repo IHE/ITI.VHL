@@ -19,6 +19,6 @@ url of TA is [[ActorDefinition-TrustAnchor.html]]
 url of TrustVHLR is [[ActorDefinition-VHLReceiver.html]]
 url of TrustVHLS is [[ActorDefinition-VHLSharer.html]]
 
-TrustVHLS -- TA : "  Submit PKI Material with DID [ITI-YY1]\n  Retrieve Trust List with DID [ITI-YY2]"
-TA -- TrustVHLR : "  Submit PKI Material with DID [ITI-YY1]\n  Retrieve Trust List with DID [ITI-YY2]"
+TrustVHLS -- TA : "  Submit PKI Material with DID [ITI-131]\n  Retrieve Trust List with DID [ITI-132]"
+TA -- TrustVHLR : "  Submit PKI Material with DID [ITI-131]\n  Retrieve Trust List with DID [ITI-132]"
 @enduml

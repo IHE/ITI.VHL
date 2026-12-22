@@ -5,7 +5,7 @@ hide footbox
 participant "VHL Holder" as Holder
 participant "VHL Sharer" as Sharer
 
-Holder -> Sharer: Generate VHL Request [ITI-YY3]
+Holder -> Sharer: Generate VHL Request [ITI-133]
 note right
   Request VHL generation
 end note

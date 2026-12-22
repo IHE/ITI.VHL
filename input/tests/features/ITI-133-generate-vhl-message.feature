@@ -1,5 +1,5 @@
-Feature: ITI-YY3 Generate VHL – Message Semantics
-  Defines the format of the ITI-YY3 request and response messages.
+Feature: ITI-133 Generate VHL – Message Semantics
+  Defines the format of the ITI-133 request and response messages.
   The request is an HTTP POST FHIR operation; the response is a FHIR operation
   response containing a Binary QR code. Defined here once for both the
   VHL Holder (initiator) and VHL Sharer (responder) actor files.

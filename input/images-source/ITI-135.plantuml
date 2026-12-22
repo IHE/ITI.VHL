@@ -5,7 +5,7 @@ hide footbox
 participant "VHL Receiver" as Receiver
 participant "VHL Sharer" as Sharer
 
-Receiver -> Sharer: Retrieve Manifest Request [ITI-YY5]\nPOST /List/_search\n(authenticated)
+Receiver -> Sharer: Retrieve Manifest Request [ITI-135]\nPOST /List/_search\n(authenticated)
 Sharer --> Receiver: Retrieve Manifest Response\nFHIR Bundle (searchset)
 
 @enduml

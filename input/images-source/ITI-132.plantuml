@@ -5,13 +5,13 @@ hide footbox
 participant "VHL Sharer\nor\nVHL Receiver" as Client
 participant "Trust Anchor" as TA
 
-Client -> TA: Retrieve Trust List Request [ITI-YY2]
+Client -> TA: Retrieve Trust List Request [ITI-132]
 note right
   Request PKI material
   (certificates, keys, CRLs)
 end note
 
-TA --> Client: Retrieve Trust List Response [ITI-YY2]
+TA --> Client: Retrieve Trust List Response [ITI-132]
 note left
   Trust List with
   validated PKI material

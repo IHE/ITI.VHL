@@ -1,5 +1,5 @@
-Feature: ITI-YY5 Retrieve Manifest – Message Semantics
-  Defines the format of the ITI-YY5 request and response messages.
+Feature: ITI-135 Retrieve Manifest – Message Semantics
+  Defines the format of the ITI-135 request and response messages.
   The request is an HTTP POST to /List/_search with FHIR search parameters
   and SHL parameters. Where one of the Sign Manifest Request Options is in use,
   authentication is via that option: HTTP Message Signatures (RFC 9421), OAuth with

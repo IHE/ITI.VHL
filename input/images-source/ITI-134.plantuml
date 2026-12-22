@@ -5,7 +5,7 @@ hide footbox
 participant "VHL Holder" as Holder
 participant "VHL Receiver" as Receiver
 
-Holder -> Receiver: Provide VHL [ITI-YY4]
+Holder -> Receiver: Provide VHL [ITI-134]
 Receiver --> Holder: (Optional Acknowledgment)
 
 

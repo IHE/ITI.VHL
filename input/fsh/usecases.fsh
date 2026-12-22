@@ -150,7 +150,7 @@ A critical privacy requirement for the EVC is unlinkability: Article 5a(16) of [
 
 > (b) enable privacy preserving techniques which ensure unlinkability, where the attestation of attributes does not require the identification of the user.
 
-The **Sign Manifest Request Option (Verifiable Credential)** (ITI-YY5 Section 2:3.YY5.4.1.6) is relevant to the EUVAC context: the self-issued VC binds each manifest request cryptographically to the receiver's identity and the specific decoded manifest, ensuring the VHL Sharer can authenticate the receiver without maintaining a persistent session or correlating requests across VHL presentations — supporting the unlinkability requirements above when combined with appropriate key management practices.
+The **Sign Manifest Request Option (Verifiable Credential)** (ITI-135 Section 2:3.135.4.1.6) is relevant to the EUVAC context: the self-issued VC binds each manifest request cryptographically to the receiver's identity and the specific decoded manifest, ensuring the VHL Sharer can authenticate the receiver without maintaining a persistent session or correlating requests across VHL presentations — supporting the unlinkability requirements above when combined with appropriate key management practices.
 """
 
 

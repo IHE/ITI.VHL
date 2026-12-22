@@ -2,8 +2,8 @@ Instance: IHE.VHL.TrustAnchor
 InstanceOf: CapabilityStatement
 Usage: #definition
 * name = "TrustAnchor"
-* title = "Trust Anchor"
-* description = "CapabilityStatement for Trust Anchor Actor in the IHE IT Infrastructure Technical Framework Supplement IHE VHL. An authorized organization in the trust framework that manages and distributes PKI material—such as public key certificates and revocation lists—to participants in the network. It ensures that this material is trustworthy and available, enabling VHL Sharers and VHL Receivers to verify digital signatures and authenticate the origin of shared data."
+* title = "Trust Anchor Server Capability Statement"
+* description = "CapabilityStatement for Trust Anchor Actor in the IHE IT Infrastructure Technical Framework Supplement IHE VHL. A system that maintains and publishes the trust list for a VHL trust network. It accepts PKI material submitted by VHL Sharers and VHL Receivers as Decentralized Identifiers (DIDs) Documents and makes it available to participants, so that they can verify VHL signatures and authenticate one another."
 * status = $pubStatus#active
 * date = "2024-12-31"
 * publisher = "IHE"
@@ -13,7 +13,7 @@ Usage: #definition
 * format[+] = #"application/fhir+json"
 * rest
   * mode = #server
-  * documentation = "Trust Anchor actor manages and distributes PKI material (public key certificates and revocation lists) via DID-based protocols defined in the ITI-YY1 Submit PKI Material with DID and ITI-YY2 Retrieve Trust List with DID transactions."
+  * documentation = "Trust Anchor actor manages and distributes PKI material (public key certificates and revocation lists) via DID-based protocols defined in the ITI-131 Submit PKI Material with DID and ITI-132 Retrieve Trust List with DID transactions."
 
 Instance: VHLSharerCapabilityStatement
 InstanceOf: CapabilityStatement
@@ -24,7 +24,7 @@ Usage: #definition
 * date = "2024-12-31"
 * experimental = false
 * publisher = "IHE ITI"
-* description = "Capability Statement for a VHL Sharer implementing the Retrieve Manifest [ITI-YY5] transaction as a server. This server supports FHIR search on List resources with _include parameter to retrieve document manifests authorized by Verified Health Links."
+* description = "Capability Statement for a VHL Sharer implementing the Retrieve Manifest [ITI-135] transaction as a server. This server supports FHIR search on List resources with _include parameter to retrieve document manifests authorized by Verifiable Health Links."
 * kind = #requirements
 * fhirVersion = #4.0.1
 * format[0] = #application/fhir+json
@@ -32,7 +32,7 @@ Usage: #definition
 
 * rest
   * mode = #server
-  * documentation = "VHL Sharer provides access to document manifests (List resources) and references (DocumentReference resources) authorized by Verified Health Links (VHLs). Authorization is based on validated VHL tokens containing manifest URLs with folder IDs."
+  * documentation = "VHL Sharer provides access to document manifests (List resources) and references (DocumentReference resources) authorized by Verifiable Health Links (VHLs). Authorization is based on validated VHL tokens containing manifest URLs with folder IDs."
   
   * security
     * description = "Implementations SHALL support ATNA Authenticate Node [ITI-19] for mutual TLS authentication. VHL-based authorization is required (folder ID in _id parameter), optionally supplemented by OAuth 2.0 or other token-based authentication."
@@ -99,7 +99,7 @@ Usage: #definition
 * date = "2024-12-31"
 * experimental = false
 * publisher = "IHE ITI"
-* description = "Capability Statement for a VHL Receiver implementing the Retrieve Manifest [ITI-YY5] transaction as a client. This client searches for List resources using VHL-authorized manifest URLs and can request inclusion of DocumentReference resources via the _include parameter."
+* description = "Capability Statement for a VHL Receiver implementing the Retrieve Manifest [ITI-135] transaction as a client. This client searches for List resources using VHL-authorized manifest URLs and can request inclusion of DocumentReference resources via the _include parameter."
 * kind = #requirements
 * fhirVersion = #4.0.1
 * format[0] = #application/fhir+json
@@ -107,7 +107,7 @@ Usage: #definition
 
 * rest
   * mode = #client
-  * documentation = "VHL Receiver retrieves document manifests (List resources) and optionally DocumentReference resources from VHL Sharers using VHL-authorized manifest URLs. The client extracts the manifest URL from the VHL payload (obtained via ITI-YY4 Provide VHL) and performs a FHIR search with mandatory parameters."
+  * documentation = "VHL Receiver retrieves document manifests (List resources) and optionally DocumentReference resources from VHL Sharers using VHL-authorized manifest URLs. The client extracts the manifest URL from the VHL payload (obtained via ITI-134 Provide VHL) and performs a FHIR search with mandatory parameters."
   
   * security
     * description = "Implementations SHALL support ATNA Authenticate Node [ITI-19] for mutual TLS authentication. The VHL Receiver SHALL provide the VHL authorization token (folder ID) and MAY provide additional authentication tokens (OAuth 2.0, JWS signatures)."

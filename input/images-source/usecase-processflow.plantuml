@@ -9,21 +9,21 @@ participant "VHL Receiver" as VHLR
 
 == Onboarding to the trust network ==
 
-VHLS -> TA : 01 Submit PKI Material with DID [ITI-YY1]
-VHLR -> TA : 02 Submit PKI Material with DID [ITI-YY1]
-VHLS -> TA : 03 Retrieve Trust List with DID [ITI-YY2]
-VHLR -> TA : 04 Retrieve Trust List with DID [ITI-YY2]
+VHLS -> TA : 01 Submit PKI Material with DID [ITI-131]
+VHLR -> TA : 02 Submit PKI Material with DID [ITI-131]
+VHLS -> TA : 03 Retrieve Trust List with DID [ITI-132]
+VHLR -> TA : 04 Retrieve Trust List with DID [ITI-132]
 
 == VHL issuance ==
 
-VHLH -> VHLS : 05 Generate VHL [ITI-YY3]
+VHLH -> VHLS : 05 Generate VHL [ITI-133]
 VHLS --> VHLH : 06 VHL (QR code or Verifiable Credential)
 
 == VHL presentation and document retrieval ==
 
-VHLH -> VHLR : 07 Provide VHL [ITI-YY4]
+VHLH -> VHLR : 07 Provide VHL [ITI-134]
 VHLR -> VHLR : 08 Verify VHL signature\nagainst trust list
-VHLR -> VHLS : 09 Retrieve Manifest [ITI-YY5]\n(ATNA secure channel)
+VHLR -> VHLS : 09 Retrieve Manifest [ITI-135]\n(ATNA secure channel)
 VHLS --> VHLR : 10 Manifest\nFHIR Bundle (searchset)
 VHLR -> VHLS : 11 Retrieve Document [ITI-68]
 VHLS --> VHLR : 12 Documents and digital signatures

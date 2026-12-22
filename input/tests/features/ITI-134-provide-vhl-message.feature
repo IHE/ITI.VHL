@@ -1,11 +1,11 @@
-Feature: ITI-YY4 Provide VHL – Message Semantics
-  Defines the format of the VHL message (QR code) exchanged in ITI-YY4:
+Feature: ITI-134 Provide VHL – Message Semantics
+  Defines the format of the VHL message (QR code) exchanged in ITI-134:
   the encoding pipeline (HC1: → Base45 → ZLIB → CWT), CWT structure,
   and SHL payload field requirements. These apply to both the VHL Holder
   (who presents) and the VHL Receiver (who decodes and validates).
 
   Background:
-    Given a VHL QR code produced via ITI-YY3
+    Given a VHL QR code produced via ITI-133
 
   # ─── QR Code Physical Format ─────────────────────────────────────────────────
 

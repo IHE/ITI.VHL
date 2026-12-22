@@ -1,9 +1,9 @@
-Feature: ITI-YY1 Submit PKI Material – Trust Anchor Expected Actions
+Feature: ITI-131 Submit PKI Material – Trust Anchor Expected Actions
   As the Trust Anchor (Responder) receiving DID Document submissions,
   these scenarios verify that the Trust Anchor correctly authenticates submitters,
   catalogs approved submissions, and returns the correct HTTP response codes.
   Message semantics (structure and cryptographic material validation) are defined
-  in ITI-YY1-submit-pki-material-message.feature.
+  in ITI-131-submit-pki-material-message.feature.
 
   Background:
     Given the Trust Anchor is running at "https://trust-anchor.example.org/did"
@@ -63,7 +63,7 @@ Feature: ITI-YY1 Submit PKI Material – Trust Anchor Expected Actions
     When the Trust Anchor processes the submission
     Then the Trust Anchor SHALL reject the submission
 
-  # ─── §2:3.YY1.5.4 DID Document Validation ─────────────────────────────────
+  # ─── §2:3.131.5.4 DID Document Validation ─────────────────────────────────
 
   @security @SHALL
   Scenario: Trust Anchor validates cryptographic algorithms are from an approved list
@@ -135,7 +135,7 @@ Feature: ITI-YY1 Submit PKI Material – Trust Anchor Expected Actions
     When cataloging is complete
     Then the Trust Anchor SHALL make the DID Document accessible via its retrieval endpoint
 
-  # ─── §2:3.YY1.5.5 Revocation and Updates ─────────────────────────────────────────────────
+  # ─── §2:3.131.5.5 Revocation and Updates ─────────────────────────────────────────────────
 
   @responder-actions @SHALL
   Scenario: Trust Anchor supports updating a previously registered DID Document
@@ -161,7 +161,7 @@ Feature: ITI-YY1 Submit PKI Material – Trust Anchor Expected Actions
     When an audit query is made
     Then the Trust Anchor MAY provide a history of prior DID Document versions
 
-  # ─── §2:3.YY1.5.1 DID Document Integrity ───────────────────────────────────
+  # ─── §2:3.131.5.1 DID Document Integrity ───────────────────────────────────
 
   @security @SHALL
   Scenario: Trust Anchor verifies the authenticity of submitted DID Documents
@@ -169,7 +169,7 @@ Feature: ITI-YY1 Submit PKI Material – Trust Anchor Expected Actions
     When the Trust Anchor processes the submission
     Then the Trust Anchor SHALL verify the authenticity of the DID Document
 
-  # ─── §2:3.YY1.5.3 Identity Verification ────────────────────────────────────
+  # ─── §2:3.131.5.3 Identity Verification ────────────────────────────────────
 
   @security @SHALL
   Scenario: Trust Anchor authenticates the identity of every submitting entity

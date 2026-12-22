@@ -9,13 +9,13 @@ activate VHLH
 activate VHLS
 
 
-VHLH -> VHLS : Generate VHL request [ITI-YY3]
-VHLS -> VHLH : Generate VHL response [ITI-YY3]
+VHLH -> VHLS : Generate VHL request [ITI-133]
+VHLS -> VHLH : Generate VHL response [ITI-133]
 
 activate VHLR
-VHLH -> VHLR : Provide VHL  [ITI-YY4]
-VHLR -> VHLS : Retrieve Manifest request [ITI-YY5]
-VHLS -> VHLR : Retrieve Manifest response [ITI-YY5]
+VHLH -> VHLR : Provide VHL  [ITI-134]
+VHLR -> VHLS : Retrieve Manifest request [ITI-135]
+VHLS -> VHLR : Retrieve Manifest response [ITI-135]
 
 
 @enduml
