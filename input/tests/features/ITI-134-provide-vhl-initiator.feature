@@ -1,11 +1,11 @@
-Feature: ITI-YY4 Provide VHL – VHL Holder Expected Actions
+Feature: ITI-134 Provide VHL – VHL Holder Expected Actions
   As a VHL Holder (Initiator) presenting a VHL QR code to a VHL Receiver,
   these scenarios verify the actions the VHL Holder SHALL take before, during,
   and after QR code presentation, including validity checks and passcode handling.
-  Message format is defined in ITI-YY4-provide-vhl-message.feature.
+  Message format is defined in ITI-134-provide-vhl-message.feature.
 
   Background:
-    Given the VHL Holder has a valid VHL QR code obtained from a VHL Sharer via ITI-YY3
+    Given the VHL Holder has a valid VHL QR code obtained from a VHL Sharer via ITI-133
     And the VHL Holder is in the presence of or connected to a VHL Receiver
 
   # ─── Pre-transmission Validity Checks ────────────────────────────────────────

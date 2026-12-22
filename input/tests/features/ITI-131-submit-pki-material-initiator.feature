@@ -1,8 +1,8 @@
-Feature: ITI-YY1 Submit PKI Material – Initiator Expected Actions
+Feature: ITI-131 Submit PKI Material – Initiator Expected Actions
   As a VHL Sharer or VHL Receiver (Initiator) submitting PKI material to the Trust Anchor,
   these scenarios verify the actions the initiator SHALL take when generating keys,
   constructing and submitting the DID Document, handling responses, and retaining private keys.
-  Message structure conformance is defined in ITI-YY1-submit-pki-material-message.feature.
+  Message structure conformance is defined in ITI-131-submit-pki-material-message.feature.
 
   Background:
     Given the initiator is a VHL Sharer or VHL Receiver
@@ -70,7 +70,7 @@ Feature: ITI-YY1 Submit PKI Material – Initiator Expected Actions
     Then the initiator SHALL retain the corresponding private keys in secure storage
     And the private keys SHALL NOT be accessible to unauthorised parties
 
-  # ─── §2:3.YY1.5.1 DID Document Integrity ───────────────────────────────────
+  # ─── §2:3.131.5.1 DID Document Integrity ───────────────────────────────────
 
   @security @SHOULD
   Scenario: Submitting entity signs the DID Document using its own verification method

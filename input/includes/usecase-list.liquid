@@ -5,7 +5,7 @@
 
   Required extensions per instance:
     usecase-sort-order     (valueString, zero-padded 4-digit e.g. "0110")
-    usecase-section-number (valueString, e.g. "XX.4.2.1.1")
+    usecase-section-number (valueString, e.g. "58.4.2.1.1")
     usecase-heading-level  (valueInteger, 4 or 5)
 
   R4 fields (may appear as native fields or R5 cross-version extensions
@@ -52,7 +52,7 @@
   {% assign _section_ext = _scenario.extension | where: "url", _ext_section | first %}
   {% assign _level_ext   = _scenario.extension | where: "url", _ext_level   | first %}
 
-  {% assign _section_str = _section_ext.valueString  | default: "XX.4.2.X" %}
+  {% assign _section_str = _section_ext.valueString  | default: "58.4.2.X" %}
   {% assign _level_int   = _level_ext.valueInteger   | default: 4 %}
 
   {% assign _title_str = _scenario.name %}

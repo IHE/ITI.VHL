@@ -1,8 +1,8 @@
-Feature: ITI-YY2 Retrieve Trust List – Initiator Expected Actions
+Feature: ITI-132 Retrieve Trust List – Initiator Expected Actions
   As a VHL Sharer or VHL Receiver (Initiator) retrieving the trust list,
   these scenarios verify the actions the initiator SHALL take when constructing
   requests, processing responses, caching key material, and handling errors.
-  Message format is defined in ITI-YY2-retrieve-trust-list-message.feature.
+  Message format is defined in ITI-132-retrieve-trust-list-message.feature.
 
   Background:
     Given the requester is a VHL Sharer or VHL Receiver

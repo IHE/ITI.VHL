@@ -1,4 +1,4 @@
-Feature: ITI-YY3 Generate VHL – VHL Sharer Expected Actions
+Feature: ITI-133 Generate VHL – VHL Sharer Expected Actions
   As a VHL Sharer (Responder) generating a VHL,
   these scenarios verify the complete VHL generation pipeline: passcode security,
   folder ID and key generation, SHL payload construction, HCERT/CWT encoding,

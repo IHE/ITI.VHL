@@ -1,4 +1,4 @@
-Feature: ITI-YY2 Retrieve Trust List – Trust Anchor Expected Actions
+Feature: ITI-132 Retrieve Trust List – Trust Anchor Expected Actions
   As the Trust Anchor (Responder) serving trust list requests,
   these scenarios verify that the Trust Anchor correctly filters out inactive documents,
   authenticates and authorises requesters, constructs conformant responses,
@@ -83,7 +83,7 @@ Feature: ITI-YY2 Retrieve Trust List – Trust Anchor Expected Actions
     When the Trust Anchor processes the request
     Then the response SHALL be HTTP 404 Not Found
 
-  # ─── §2:3.YY2.5.1 Secure Retrieval ────────────────────────────────────────
+  # ─── §2:3.132.5.1 Secure Retrieval ────────────────────────────────────────
 
   @security @SHALL
   Scenario: All Retrieve Trust List interactions occur over a secure connection
@@ -97,7 +97,7 @@ Feature: ITI-YY2 Retrieve Trust List – Trust Anchor Expected Actions
     When the Trust Anchor applies access control
     Then the Trust Anchor SHOULD authenticate requesting entities before serving trust material
 
-  # ─── §2:3.YY2.5.4 Revocation ──────────────────────────────────────────────
+  # ─── §2:3.132.5.4 Revocation ──────────────────────────────────────────────
 
   @responder-actions @SHALL
   Scenario: Trust Anchor only serves active non-revoked DID Documents
@@ -117,7 +117,7 @@ Feature: ITI-YY2 Retrieve Trust List – Trust Anchor Expected Actions
     When a retrieval request is made
     Then the Trust Anchor SHALL support timely updates so revoked material is not served
 
-  # ─── §2:3.YY2.5.5 Endpoint Security ───────────────────────────────────────
+  # ─── §2:3.132.5.5 Endpoint Security ───────────────────────────────────────
 
   @security @SHOULD
   Scenario: Trust Anchor implements rate limiting to prevent abuse

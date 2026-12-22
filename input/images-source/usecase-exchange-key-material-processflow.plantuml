@@ -10,15 +10,15 @@ activate TA
 activate VHLR
 activate VHLS
 
-VHLS -> TA : Publish PKI material request [ITI-YY1]
-TA -> VHLS : Publish PKI material response [ITI-YY1]
-VHLR -> TA : Publish PKI material request [ITI-YY1]
-TA -> VHLR : Publish PKI material response [ITI-YY1]
+VHLS -> TA : Publish PKI material request [ITI-131]
+TA -> VHLS : Publish PKI material response [ITI-131]
+VHLR -> TA : Publish PKI material request [ITI-131]
+TA -> VHLR : Publish PKI material response [ITI-131]
 
-VHLS -> TA : Retrieve PKI material request [ITI-YY2]
-TA -> VHLS : Retrieve PKI material response [ITI-YY2]
-VHLR -> TA : Retrieve PKI material request [ITI-YY2]
-TA -> VHLR : Retrieve PKI material response [ITI-YY2]
+VHLS -> TA : Retrieve PKI material request [ITI-132]
+TA -> VHLS : Retrieve PKI material response [ITI-132]
+VHLR -> TA : Retrieve PKI material request [ITI-132]
+TA -> VHLR : Retrieve PKI material response [ITI-132]
 
 
 deactivate TA

@@ -436,7 +436,7 @@ Usage: #definition
 * status = $pubStatus#active
 * publisher = "IHE"
 * description = """
-Having obtained a manifest through [Retrieve Manifest [ITI-YY5]](ITI-YY5.html), the [VHL Receiver](ActorDefinition-VHLReceiver.html) SHALL retrieve each health document it needs from the location that manifest gives for it, using [MHD ITI-68 Retrieve Document](https://profiles.ihe.net/ITI/MHD/ITI-68.html).
+Having obtained a manifest through [Retrieve Manifest [ITI-135]](ITI-135.html), the [VHL Receiver](ActorDefinition-VHLReceiver.html) SHALL retrieve each health document it needs from the location that manifest gives for it, using [MHD ITI-68 Retrieve Document](https://profiles.ihe.net/ITI/MHD/ITI-68.html).
 
 Document binaries are encrypted. The Receiver decrypts each one using the symmetric key carried in the `key` field of the VHL payload.
 

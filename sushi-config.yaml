@@ -57,16 +57,16 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
 resources:
   ActorDefinition/TrustAnchor:
     name: "Trust Anchor"
-    description: "An authorized organization in the trust framework that manages and distributes PKI material—such as public key certificates and revocation lists—to participants in the network."
+    description: "A system that maintains and publishes the trust list for a VHL trust network. It accepts PKI material submitted by VHL Sharers and VHL Receivers as Decentralized Identifiers (DIDs) Documents and makes it available to participants, so that they can verify VHL signatures and authenticate one another."
   ActorDefinition/VHLHolder:
     name: "VHL Holder"
-    description: "An individual—typically the patient or their delegate—who possesses a Verifiable Health Link (VHL) and presents it to a VHL Receiver."
+    description: "An entity that requests a Verifiable Health Link (VHL) from a VHL Sharer, holds it, and presents it to a VHL Receiver of the patient's choosing."
   ActorDefinition/VHLReceiver:
     name: "VHL Receiver"
-    description: "A system or organization that receives a VHL from a VHL Holder and uses it to retrieve health documents from a VHL Sharer, after verifying the authenticity and integrity of the VHL."
+    description: "A system that scans a Verifiable Health Link (VHL) from a VHL Holder, verifies it against the trust list, and uses it to retrieve a document manifest from a VHL Sharer."
   ActorDefinition/VHLSharer:
     name: "VHL Sharer"
-    description: "A system that generates VHLs, provides them to a VHL Holder, and responds to requests from a VHL Receiver to retrieve document manifests authorized by the VHL."
+    description: "A system that generates a Verifiable Health Link (VHL) at the request of a VHL Holder, and that returns the manifest of the documents a VHL designates when a VHL Receiver presents it."
   ExampleScenario/UseCaseGDHCN:
     name: "WHO GDHCN Trust Establishment"
     description: "Use case describing how participating jurisdictions establish trust within the WHO Global Digital Health Certification Network (GDHCN) through PKI material submission and trust list distribution."
@@ -98,22 +98,22 @@ pages:
     title: Verifiable Health Links (VHL) Home
     generation: markdown
   volume-1.md:
-    title: 1:XX Verifiable Health Links (VHL) - Volume 1
+    title: 1:58 Verifiable Health Links (VHL) - Volume 1
     generation: markdown
-  ITI-YY1.md:
-    title: 2:3.YY1 Submit PKI Material with DID
+  ITI-131.md:
+    title: 2:3.131 Submit PKI Material with DID
     generation: markdown
-  ITI-YY2.md:
-    title: 2:3.YY2 Retrieve Trust List with DID
+  ITI-132.md:
+    title: 2:3.132 Retrieve Trust List with DID
     generation: markdown
-  ITI-YY3.md:
-    title: 2:3.YY3 Generate VHL
+  ITI-133.md:
+    title: 2:3.133 Generate VHL
     generation: markdown
-  ITI-YY4.md:
-    title: 2:3.YY4 Provide VHL
+  ITI-134.md:
+    title: 2:3.134 Provide VHL
     generation: markdown
-  ITI-YY5.md:
-    title: 2:3.YY5 Retrieve Manifest
+  ITI-135.md:
+    title: 2:3.135 Retrieve Manifest
     generation: markdown
   testplan.md:
     title: "Test Plan"
@@ -143,11 +143,11 @@ menu:
     Security Considerations: volume-1.html#security-considerations
     Cross-Profile Considerations: volume-1.html#other-grouping
   Volume 2:
-    Submit PKI Material with DID [ITI-YY1]: ITI-YY1.html
-    Retrieve Trust List with DID [ITI-YY2]: ITI-YY2.html
-    Generate VHL [ITI-YY3]: ITI-YY3.html
-    Provide VHL [ITI-YY4]: ITI-YY4.html
-    Retrieve Manifest [ITI-YY5]: ITI-YY5.html
+    Submit PKI Material with DID [ITI-131]: ITI-131.html
+    Retrieve Trust List with DID [ITI-132]: ITI-132.html
+    Generate VHL [ITI-133]: ITI-133.html
+    Provide VHL [ITI-134]: ITI-134.html
+    Retrieve Manifest [ITI-135]: ITI-135.html
   Artifacts: artifacts.html
   Other:
     Changes to Other IHE Specifications: other.html

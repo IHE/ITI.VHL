@@ -3,7 +3,7 @@
 {% assign title = actordefinition.extension | where: "url", "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.title" | first %}
 {% assign descr = actordefinition.extension | where: "url", "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.description" | first %}
 
-<h4>XX.1.1.X {{title.valueString}}</h4>
+<h4>1:58.1.1.{{ include.index }} {{title.valueString}}</h4>
 
 {{descr.valueMarkdown | markdownify}}
 

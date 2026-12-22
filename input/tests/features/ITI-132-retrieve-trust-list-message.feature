@@ -1,5 +1,5 @@
-Feature: ITI-YY2 Retrieve Trust List – Message Semantics
-  Defines the format of the ITI-YY2 request and response messages.
+Feature: ITI-132 Retrieve Trust List – Message Semantics
+  Defines the format of the ITI-132 request and response messages.
   The mechanism used to retrieve a DID Document is determined by the DID method
   of the DID being resolved. The Trust Anchor SHALL have made available at least
   one endpoint accessible to all participants in the trust network.

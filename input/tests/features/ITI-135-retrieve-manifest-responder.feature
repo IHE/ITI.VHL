@@ -1,4 +1,4 @@
-Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
+Feature: ITI-135 Retrieve Manifest – VHL Sharer Expected Actions
   As a VHL Sharer (Responder) serving document manifest requests,
   these scenarios verify that the VHL Sharer correctly authenticates the receiver,
   authorizes the VHL, executes the FHIR search, and returns the manifest Bundle.
@@ -93,7 +93,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
     When the "jti" claim is evaluated
     Then the authorization server SHOULD check the "jti" claim to prevent replay attacks
 
-  # ─── §2:3.YY5.5.5 Trust Network Validation ────────────────────────────────
+  # ─── §2:3.135.5.5 Trust Network Validation ────────────────────────────────
 
   @security @option-sign-manifest-request @SHALL
   Scenario: VHL Sharer claiming a Sign Manifest Request Option authenticates the VHL Receiver
@@ -130,7 +130,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
   Scenario: VHL Sharer validates the VHL COSE signature from HCERT
     Given the VHL Sharer is authorizing the request
     When VHL validation is performed
-    Then the VHL Sharer SHALL validate the VHL signature (HCERT/CWT COSE signature from ITI-YY3)
+    Then the VHL Sharer SHALL validate the VHL signature (HCERT/CWT COSE signature from ITI-133)
 
   @responder-actions @SHALL
   Scenario: VHL Sharer rejects a request for a VHL that is no longer active with HTTP 404
@@ -187,7 +187,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
     Then the VHL Sharer SHALL ignore the "_include" parameter
     And the response Bundle SHALL contain only the List resource
 
-  # ─── §2:3.YY5.5.1 Transport Security ──────────────────────────────────────
+  # ─── §2:3.135.5.1 Transport Security ──────────────────────────────────────
 
   @security @SHALL
   Scenario: VHL Sharer complies with IHE ATNA Profile for transport security
@@ -195,7 +195,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
     When transport security is evaluated
     Then the implementation SHALL comply with the IHE ATNA Profile (ITI TF-1: Section 9) for transport security requirements
 
-  # ─── §2:3.YY5.5.7 Rate Limiting ───────────────────────────────────────────
+  # ─── §2:3.135.5.7 Rate Limiting ───────────────────────────────────────────
 
   @responder-actions @SHOULD
   Scenario: VHL Sharer implements rate limiting per receiver and per folder ID
@@ -210,7 +210,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
     Then the VHL Sharer SHALL return HTTP 429 Too Many Requests
     And the response SHALL include a FHIR OperationOutcome with issue.code "throttled"
 
-  # ─── §2:3.YY5.5.6 Audit Logging ───────────────────────────────────────────
+  # ─── §2:3.135.5.6 Audit Logging ───────────────────────────────────────────
 
   @responder-actions @SHOULD
   Scenario: VHL Sharer logs all manifest access requests including failed ones
@@ -218,7 +218,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Sharer Expected Actions
     When the audit event is recorded
     Then the VHL Sharer SHOULD log receiver identity, folder ID, authentication method, authorization decision, and timestamp
 
-  # ─── §2:3.YY5.5.5 Passcode Security ───────────────────────────────────────
+  # ─── §2:3.135.5.5 Passcode Security ───────────────────────────────────────
 
   @security @SHOULD
   Scenario: VHL Sharer rate limits failed passcode attempts

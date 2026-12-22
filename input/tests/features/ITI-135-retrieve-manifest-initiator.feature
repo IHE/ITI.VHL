@@ -1,11 +1,11 @@
-Feature: ITI-YY5 Retrieve Manifest – VHL Receiver Expected Actions
+Feature: ITI-135 Retrieve Manifest – VHL Receiver Expected Actions
   As a VHL Receiver (Initiator) retrieving the document manifest,
   these scenarios verify the actions the VHL Receiver SHALL take when constructing
   the authenticated request, handling OAuth (SSRAA Option), and processing the response.
-  Message format is defined in ITI-YY5-retrieve-manifest-message.feature.
+  Message format is defined in ITI-135-retrieve-manifest-message.feature.
 
   Background:
-    Given the VHL Receiver has decoded and validated a VHL via ITI-YY4
+    Given the VHL Receiver has decoded and validated a VHL via ITI-134
     And the VHL Receiver has extracted the manifest URL from the SHL payload
     And the VHL Receiver has its own private key registered in the trust list
 
@@ -104,7 +104,7 @@ Feature: ITI-YY5 Retrieve Manifest – VHL Receiver Expected Actions
     When subsequent Retrieve Manifest requests are needed within that lifetime
     Then the VHL Receiver MAY reuse the access token until its "exp" claim is reached
 
-  # ─── §2:3.YY5.5.5 Trust Network Validation ────────────────────────────────
+  # ─── §2:3.135.5.5 Trust Network Validation ────────────────────────────────
 
   @security @SHALL
   Scenario: VHL Receiver authenticates the VHL Sharer's participation in the trust network

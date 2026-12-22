@@ -1,12 +1,12 @@
-Feature: ITI-YY4 Provide VHL – VHL Receiver Expected Actions
+Feature: ITI-134 Provide VHL – VHL Receiver Expected Actions
   As a VHL Receiver (Responder) decoding and validating a VHL QR code,
   these scenarios verify the complete nine-step decode pipeline, error handling,
   post-decoding actions, and optional acknowledgment behaviour.
-  Message format is defined in ITI-YY4-provide-vhl-message.feature.
+  Message format is defined in ITI-134-provide-vhl-message.feature.
 
   Background:
     Given the VHL Receiver has a QR code scanner
-    And the VHL Receiver has access to the trust list obtained via ITI-YY2
+    And the VHL Receiver has access to the trust list obtained via ITI-132
 
   # ─── Step 1: Scan QR Code ────────────────────────────────────────────────────
 
@@ -160,7 +160,7 @@ Feature: ITI-YY4 Provide VHL – VHL Receiver Expected Actions
   Scenario: VHL Receiver may prompt for passcode when P flag is present
     Given the SHL payload "flag" contains "P"
     When the VHL Receiver processes the payload
-    Then the VHL Receiver MAY prompt the user for the passcode (required for ITI-YY5)
+    Then the VHL Receiver MAY prompt the user for the passcode (required for ITI-135)
 
   # ─── Post-decoding Actions ───────────────────────────────────────────────────
 
@@ -178,9 +178,9 @@ Feature: ITI-YY4 Provide VHL – VHL Receiver Expected Actions
     And SHALL note whether "_include=List:item" is present
 
   @responder-actions @SHALL
-  Scenario: VHL Receiver prepares a request structure for ITI-YY5
+  Scenario: VHL Receiver prepares a request structure for ITI-135
     Given the manifest URL and SHL parameters are ready
-    When the VHL Receiver prepares the ITI-YY5 request
+    When the VHL Receiver prepares the ITI-135 request
     Then the request SHALL be an HTTP POST to the manifest URL "_search" endpoint
     And the request body SHALL contain the FHIR search parameters extracted from the manifest URL
     And the request body SHALL include "recipient" and "passcode" (if P flag) and optionally "embeddedLengthMax"
@@ -213,7 +213,7 @@ Feature: ITI-YY4 Provide VHL – VHL Receiver Expected Actions
     When the VHL Receiver handles the error
     Then the VHL Receiver SHALL request the user to rescan the QR code
 
-  # ─── §2:3.YY4.5.1 VHL Integrity and Authenticity ──────────────────────────
+  # ─── §2:3.134.5.1 VHL Integrity and Authenticity ──────────────────────────
 
   @security @SHALL
   Scenario: VHL Receiver verifies COSE signatures before trusting content
@@ -221,7 +221,7 @@ Feature: ITI-YY4 Provide VHL – VHL Receiver Expected Actions
     When the VHL Receiver processes the CWT
     Then the VHL Receiver SHALL verify the COSE signature before trusting the content
 
-  # ─── §2:3.YY4.5.5 Trust Network Validation ────────────────────────────────
+  # ─── §2:3.134.5.5 Trust Network Validation ────────────────────────────────
 
   @security @SHALL
   Scenario: VHL Receiver validates VHL Sharer is current participant in trust network

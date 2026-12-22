@@ -1,12 +1,12 @@
-Feature: ITI-YY1 Submit PKI Material – Message Semantics
+Feature: ITI-131 Submit PKI Material – Message Semantics
   The Submit PKI Material message is a DID Document conforming to W3C DID Core 1.0,
   submitted via HTTP POST to the Trust Anchor's /did endpoint.
-  These scenarios define what a conforming ITI-YY1 message SHALL contain.
+  These scenarios define what a conforming ITI-131 message SHALL contain.
   They apply equally to submitters (who construct the message) and the Trust Anchor
   (which validates it) — without repeating the requirement in each actor's file.
 
   Background:
-    Given a DID Document intended for submission via ITI-YY1
+    Given a DID Document intended for submission via ITI-131
 
   # ─── HTTP Transport ─────────────────────────────────────────────────────────
 
