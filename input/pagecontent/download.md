@@ -1,7 +1,7 @@
 
 You can also download:
 
-- [this entire guide](full-ig.zip)
+- [this entire guide](../full-ig.zip)
 
 
 The source code for this Implementation Guide can be found on <https://github.com/IHE/ITI.VHL>.
