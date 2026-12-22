@@ -24,7 +24,7 @@ are at the head of `input/fsh/testplans.fsh`, and the per-actor links under
 
 ## Introduction
 
-VHL is an API between four actors: Trust Anchor, VHL Sharer, VHL Holder, and VHL Receiver. The Trust Anchor manages and distributes PKI material to enable digital signature verification across the trust network. The VHL Sharer generates Verifiable Health Links and responds to manifest retrieval requests. The VHL Holder is a person who possesses a VHL and presents it to a VHL Receiver. The VHL Receiver validates the VHL, retrieves the manifest, and accesses health documents from the VHL Sharer.
+VHL is an API between four actors: Trust Anchor, VHL Sharer, VHL Holder, and VHL Receiver. The Trust Anchor manages and distributes PKI material to enable digital signature verification across the trust network. The VHL Sharer generates Verifiable Health Links and responds to manifest retrieval requests. The VHL Holder is an entity that requests a VHL from a VHL Sharer, holds it, and presents it to a VHL Receiver. The VHL Receiver validates the VHL, retrieves the manifest, and accesses health documents from the VHL Sharer.
 
 The testing focuses on the five transactions defined in this profile: Submit PKI Material with DID [ITI-131], Retrieve Trust List with DID [ITI-132], Generate VHL [ITI-133], Provide VHL [ITI-134], and Retrieve Manifest [ITI-135]. Testing is primarily focused on server-side actor expectations (Trust Anchor and VHL Sharer) where transaction semantics can be validated against conformance criteria, as well as VHL Receiver decoding and verification behavior.
 
