@@ -12,6 +12,11 @@
 /_gencontinuous.sh
 /_genonce.bat
 /_genonce.sh
+/_build.bat
+/_build.new.bat
+/_build.sh
+/_updatePublisher.bat
+/_updatePublisher.sh
 **/.index.db
 
 # Windows generated files #
